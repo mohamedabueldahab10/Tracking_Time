@@ -1,0 +1,80 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Plum, with teal for work and amber for breaks, the same as in the mobile app. */
+:root {
+  --canvas: #f6f3f8;
+  --surface: #ffffff;
+  --sunken: #eae4ee;
+  --line: #e0d8e6;
+  --ink: #2a1538;
+  --muted: #6b5a78;
+  --brand: #3a1d4d;
+  --on-brand: #ffffff;
+  --link: #7a3fa0;
+  --work: #0b7a68;
+  --work-soft: #d8f1eb;
+  --pause: #a85b00;
+  --pause-soft: #fdebd0;
+  --over: #7a3fa0;
+  --over-soft: #f0e2f9;
+  --alert: #b4233c;
+  --alert-soft: #fbe3e7;
+}
+
+.dark {
+  --canvas: #17101d;
+  --surface: #231a2b;
+  --sunken: #33273d;
+  --line: #3d3048;
+  --ink: #f6f1fa;
+  --muted: #b5a5c1;
+  --brand: #d9b8f0;
+  --on-brand: #2a1538;
+  --link: #d9b8f0;
+  --work: #5fd6bf;
+  --work-soft: #143d37;
+  --pause: #ffb861;
+  --pause-soft: #46310f;
+  --over: #cf9df0;
+  --over-soft: #432a55;
+  --alert: #ffa3b1;
+  --alert-soft: #4a1f2a;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: 'IBM Plex Sans Variable', system-ui, sans-serif;
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-on-brand: var(--on-brand);
+  --color-link: var(--link);
+  --color-work: var(--work);
+  --color-work-soft: var(--work-soft);
+  --color-pause: var(--pause);
+  --color-pause-soft: var(--pause-soft);
+  --color-over: var(--over);
+  --color-over-soft: var(--over-soft);
+  --color-alert: var(--alert);
+  --color-alert-soft: var(--alert-soft);
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+  }
+  button:not(:disabled),
+  select {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 2px;
+  }
+}

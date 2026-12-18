@@ -9,7 +9,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://YOUR-API.onrender.com"
+        "EXPO_PUBLIC_API_URL": "https://tracking-time-e7i2.onrender.com"
       }
     }
   }
